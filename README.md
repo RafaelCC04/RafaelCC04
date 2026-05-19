@@ -1,16 +1,19 @@
-## Hi there 👋
+Using Hi there 👋;
 
-<!--
-**RafaelCC04/RafaelCC04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+namespace GitHubProfile
+{
+    public record DeveloperProfile
+    {
+        public string Name { get; init; } = "Rafael Coelho";
+        public string Role { get; init; } = "Junior .NET Developer (1 Year Exp)";
+        public string[] CurrentStack { get; init; } = { "VB.NET", "Windows Forms", "SQL Server" };
+        public string[] LearningPath { get; init; } = { "C#", "ASP.NET Core", "Full Stack Web" };
+        public string CareerGoal { get; init; } = "Become a Full Stack Developer 🚀";
+        public void DisplayStatus()
+        {
+            Console.WriteLine($"👋 Hi, I'm {Name}, a {Role}.");
+            Console.WriteLine($"⚡ Currently maintaining: {string.Join(", ", CurrentStack)}");
+            Console.WriteLine($"🔥 Actively mastering: {string.Join(", ", LearningPath)} ➔ {CareerGoal}");
+        }
+    }
+}
