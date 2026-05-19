@@ -4,13 +4,6 @@ Welcome to my GitHub profile. I'm a developer passionate about building efficien
 
 💻 My Profile
 
-Below is a C# representation of my current tech stack and career focus.
-
-using System;
-
-namespace GitHubProfile
-{
-    
     public record DeveloperProfile
     {
         public string Name { get; init; } = "Rafael Coelho";
@@ -19,7 +12,6 @@ namespace GitHubProfile
         public string[] LearningPath { get; init; } = { "C#", "ASP.NET Core", "Full Stack Web", "PostGreSql" };
         public string CareerGoal { get; init; } = "Become a Modern Full Stack Developer 🚀";
     }
-}
 
 
 🛠️ Core Technologies & Learning Path
