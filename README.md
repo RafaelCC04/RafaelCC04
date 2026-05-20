@@ -1,9 +1,9 @@
 <html>
     <head>
-      <p><b>Hey, I'm Rafael 👋</b></p>
+      <h1><b>Hey, I'm Rafael 👋</b></h1>
     </head>
     <body>
-        <p><b>Who am I? 🦧 </b></p>
+        <h2><b>Who am I? 🦧 </b></h2>
     </body>
 </html>
 
@@ -20,7 +20,7 @@ public record MyProfile
 ```
 <html>
     <body>
-      <p><b>Core Technologies & Learning Path 🛠️ </b></p>
+      <h3><b>Core Technologies & Learning Path 🛠️ </b></h3>
     </body>
 </html>
 
