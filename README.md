@@ -1,21 +1,25 @@
-👋 Hi there, I'm a .NET Developer!
+<html>
+    <head>
+      <p><b>Hey, I'm Rafael 👋</b></p>
+    </head>
+</html>
 
-Welcome to my GitHub profile. I'm a developer passionate about building efficient applications and constantly learning new technologies.
+Who am I? 
 
-💻 My Profile
+```csharp
+public record MyProfile
+{
+    public string Name { get; init; } = "Rafael Coelho";
+    public string Role { get; init; } = "Junior .NET Developer";
+    public string[] CurrentStack { get; init; } = { "VB.NET", "Windows Forms", "SQL Server" };
+    public string[] LearningPath { get; init; } = { "C#", "ASP.NET Core", "Full Stack Web", "PostgreSQL" };
+    public string CareerGoal { get; init; } = "Become a Modern Full Stack Developer 🚀";
+}
 
-    public record DeveloperProfile
-    {
-        public string Name { get; init; } = "Rafael Coelho";
-        public string Role { get; init; } = "Junior .NET Developer (1 Year Exp)";
-        public string[] CurrentStack { get; init; } = { "VB.NET", "Windows Forms", "SQL Server" };
-        public string[] LearningPath { get; init; } = { "C#", "ASP.NET Core", "Full Stack Web", "PostGreSql" };
-        public string CareerGoal { get; init; } = "Become a Modern Full Stack Developer 🚀";
-    }
-
+```
 
 🛠️ Core Technologies & Learning Path
 
-Current focus at work: Maintaining robust desktop systems using VB.NET, Windows Forms, and SQL Server.
+At work: Maintaining robust desktop systems using VB.NET, Windows Forms, and SQL Server.
 
 Active learning: Deep diving into the modern C# ecosystem, building web APIs with ASP.NET Core, and preparing for full-stack web architectures.
