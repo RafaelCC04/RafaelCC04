@@ -2,9 +2,10 @@
     <head>
       <p><b>Hey, I'm Rafael 👋</b></p>
     </head>
+    <body>
+        <p><b>Who am I? 🦧 </b></p>
+    </body>
 </html>
-
-Who am I? 
 
 ```csharp
 public record MyProfile
@@ -17,8 +18,11 @@ public record MyProfile
 }
 
 ```
-
-🛠️ Core Technologies & Learning Path
+<html>
+    <body>
+      <p><b>Core Technologies & Learning Path 🛠️ </b></p>
+    </body>
+</html>
 
 At work: Maintaining robust desktop systems using VB.NET, Windows Forms, and SQL Server.
 
